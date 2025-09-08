@@ -19,7 +19,7 @@ void payment()
         printf("Payment mode : Cash \n");
 
     }
-    elseif(choice==2)
+    else if(choice==2)
     {
         printf("Payment mode : Card \n");
         int cno[16],cvv[3];
@@ -32,7 +32,7 @@ void payment()
         scanf("%d",&cvv);        
         printf("Payment Successful.\n");
     }
-    elseif(choice==3)
+    else if(choice==3)
     {
         char upid[50];
         printf("Payment mode : UPI \n");
@@ -42,6 +42,40 @@ void payment()
 
     }
     
+}
+void menu()
+{
+    printf("******Welcome to Jasate & Co, Food Service****** \n");
+    printf("1.South Indian Food \n");
+    printf("2.North Indian Food \n");
+    printf("3.Chinese Food \n");
+    int ch ;
+    printf("Enter The choice of food you want to eat : \n");
+    scanf("%d",&ch);
+    if(ch==1)
+    {
+        printf("1.Idli \n");
+        printf("2.Dosa \n");
+        printf("3.Masala Dosa  \n");
+        printf("4.Paneer Dosa \n");
+        int ch1;
+    }
+    else if(ch==2)
+    {
+        printf("1.Butter Chicken \n");
+        printf("2.Chole Bhature \n");
+        printf("3.Dal Makhani  \n");
+        printf("4.Paneer with nan \n");
+        int ch1 
+    }
+    else if(ch==3)
+    {
+        printf("1.Dim Sum \n");
+        printf("2.Momos \n");
+        printf("3.Hakka Noodles  \n");
+        printf("4.Lo Mein \n");
+        int ch1 
+    }
 }
 
 // will create the menu 
